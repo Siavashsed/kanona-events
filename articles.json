@@ -510,5 +510,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Menu Built Around One Feeling Beats Any Tasting Flight",
+    "slug": "menus-designed-around-a-feeling",
+    "meta_description": "Menus designed around a feeling turn a dinner into a memory. Kani Sedighi on how to build one, what the research says, and where it fails.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/4551176/pexels-photo-4551176.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "academic.oup.com",
+      "journals.sagepub.com",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Travis Scott Turned Fortnite Into a 12 Million Person Room",
+    "slug": "travis-scott-fortnite-astronomical-2020",
+    "meta_description": "Travis Scott's Astronomical drew 12.3 million players at once in April 2020. A curator on what it taught live events about presence, silence and scale.",
+    "date": "March 13, 2020",
+    "date_iso": "2020-03-13",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/12657546/pexels-photo-12657546.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "variety.com",
+      "epicgames.com",
+      "pollstar.com",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
