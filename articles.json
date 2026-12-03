@@ -548,5 +548,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Warm Light Soothes, Cool Light Sharpens, and Most Rooms Need Both",
+    "slug": "warm-cool-lighting-intimate-events",
+    "meta_description": "How warm and cool tones steer emotion in lighting design for intimate events, from a curator who has watched rooms change at 7:40 p.m.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/5727981/pexels-photo-5727981.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "energy.gov",
+      "health.harvard.edu",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
