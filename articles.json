@@ -566,5 +566,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Guests Forget the Menu but Remember the Weight of the Spoon",
+    "slug": "tactile-layer-texture-weight-memory",
+    "meta_description": "Why guests forget the menu but remember the spoon: how texture, weight and material build the tactile layer of event memory.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/29718954/pexels-photo-29718954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "science.org"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
