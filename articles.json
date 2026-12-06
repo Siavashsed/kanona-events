@@ -599,5 +599,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Room Remembers Before Your Guests Do",
+    "slug": "venue-story-over-square-footage",
+    "meta_description": "Why the story behind a venue matters more than its capacity, and how to read a room's smell, silence and light before you sign anything.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/10626975/pexels-photo-10626975.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "academic.oup.com",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
