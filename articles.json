@@ -616,5 +616,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Candlelight Tells the Room What to Feel Before Anyone Speaks",
+    "slug": "lighting-as-storytelling-candlelight-shadow-color",
+    "meta_description": "How candlelight, shadow and color steer a room's mood, from a curator who has lit hundreds of rooms. Real numbers, real mistakes, one rule to try tonight.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/3937681/pexels-photo-3937681.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "health.harvard.edu",
+      "nfpa.org",
+      "sciencedirect.com",
+      "wikipedia.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
