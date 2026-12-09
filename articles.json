@@ -635,5 +635,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Guests Forget the Party but Keep the Last Ten Minutes",
+    "slug": "art-of-the-farewell-event-endings",
+    "meta_description": "Guests judge an evening by how it ends. A curator explains how to design a farewell people carry for years, from silence to scent to the last object.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/9366610/pexels-photo-9366610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sagepub.com",
+      "nobelprize.org",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Twelve Million Strangers Stood in One Room That Never Existed",
+    "slug": "travis-scott-fortnite-astronomical-2020-2",
+    "meta_description": "On April 23, 2020, Travis Scott's Fortnite concert drew 12.3 million players at once. A curator on what Astronomical meant for experiential events.",
+    "date": "September 09, 2020",
+    "date_iso": "2020-09-09",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/5193532/pexels-photo-5193532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epicgames.com",
+      "tomorrowland.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
