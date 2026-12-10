@@ -671,5 +671,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Best Hosts Leave No Fingerprints on the Night",
+    "slug": "hosting-as-performance-invisible-curator",
+    "meta_description": "A curator shapes a night by deciding what guests never have to. Scent, silence, sound and the last ten minutes, from years of staging private events.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/6954461/pexels-photo-6954461.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.sagepub.com",
+      "psycnet.apa.org"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
