@@ -688,5 +688,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Forty Quinces on a Table Taught Me What Seasonality Does",
+    "slug": "natural-elements-seasonality-experiential-events",
+    "meta_description": "Why natural elements and seasonality ground an experiential event better than any budget line, with first-hand lessons from barns, orchards and cold stone.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/7705394/pexels-photo-7705394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "science.org",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
