@@ -706,5 +706,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A Room With Thirty Candles Beats One With Three Hundred",
+    "slug": "restraint-in-event-decor-atmosphere",
+    "meta_description": "Restraint in decor makes a stronger event atmosphere. What I cut, what I kept, and why a quieter room is the one guests actually remember.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/11368651/pexels-photo-11368651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jneurosci.org",
+      "who.int",
+      "pnas.org"
+    ],
+    "posted_iso": "2026-12-13",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
