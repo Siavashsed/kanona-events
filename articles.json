@@ -724,5 +724,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Layers of Sound Decide Whether a Room Gets Remembered",
+    "slug": "sound-layering-experiential-design-acoustics",
+    "meta_description": "Sound layering in experiential design starts with room acoustics, then ambient noise, then rhythm. Here's the order that works, and why most planners flip it.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/18545136/pexels-photo-18545136.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "acousticalsociety.org",
+      "doi.org",
+      "nidcd.nih.gov"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
