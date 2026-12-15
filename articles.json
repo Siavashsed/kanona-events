@@ -742,5 +742,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Room You Can't Photograph: Scent, Memory, and the Private Dinner",
+    "slug": "scent-memory-private-dinner-table",
+    "meta_description": "Why a single smell at a private dinner outlasts the menu, the music, and the faces. Notes from the table on how scent shapes memory, and where it fails.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/6185379/pexels-photo-6185379.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nobelprize.org",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
