@@ -759,5 +759,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ninety Seconds of Silence Will Do More Than Your Playlist",
+    "slug": "silence-event-atmosphere-curated",
+    "meta_description": "Silence is the most underused tool in event atmosphere. Why a held pause before the music starts decides what your guests remember.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/3937880/pexels-photo-3937880.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "heart.bmj.com",
+      "link.springer.com",
+      "who.int"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "ABBA Voyage Proved a Room Can Outlast Its Performers",
+    "slug": "abba-voyage-2022-experiential-events",
+    "meta_description": "ABBA Voyage opened in London in May 2022. A curator's report on the purpose-built arena, the digital cast, and what it changed for live events.",
+    "date": "December 08, 2022",
+    "date_iso": "2022-12-08",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/35120782/pexels-photo-35120782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "abbavoyage.com",
+      "bbc.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
