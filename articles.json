@@ -795,5 +795,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Darkness Makes One Candle Brighter Than a Hundred Bulbs",
+    "slug": "darkness-makes-light-more-powerful",
+    "meta_description": "Light is judged by comparison, not amount. How to build real darkness at an event so one small flame lands like a held breath.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/4519996/pexels-photo-4519996.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "britannica.com",
+      "webvision.med.utah.edu",
+      "ies.org",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
