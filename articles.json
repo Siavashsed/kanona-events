@@ -814,5 +814,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Guests Arrive Having Already Attended the Party Once",
+    "slug": "expectation-before-the-door-opens",
+    "meta_description": "The psychology of expectation at invitation-only events starts weeks before the door opens. A curator on what to promise, and what to hold back.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/2635829/pexels-photo-2635829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
