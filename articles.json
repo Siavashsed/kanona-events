@@ -830,5 +830,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Dinner for Eight Has a Score. Who's Writing It?",
+    "slug": "music-selection-intimate-gatherings-emotional-architecture",
+    "meta_description": "Music selection for intimate gatherings shapes how close guests sit and how long they stay. A curator on sequence, volume and silence.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/6718532/pexels-photo-6718532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nature.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Glasgow Sold a Wonka Dream and Delivered an Empty Warehouse",
+    "slug": "willys-chocolate-experience-glasgow-2024",
+    "meta_description": "Willy's Chocolate Experience collapsed in Glasgow in February 2024. What the viral failure tells event makers about AI art, trust and atmosphere.",
+    "date": "December 03, 2024",
+    "date_iso": "2024-12-03",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/35576725/pexels-photo-35576725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "en.wikipedia.org",
+      "doi.org",
+      "asa.org.uk"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
