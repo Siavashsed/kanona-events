@@ -866,5 +866,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "I Tried to Throw the Same Dinner Twice. It Died.",
+    "slug": "events-that-never-happen-twice",
+    "meta_description": "Why the best events never happen twice, and how to design a night around the one thing you can't rebuild. Notes from a curator.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/4764879/pexels-photo-4764879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "christojeanneclaude.net"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
