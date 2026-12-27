@@ -883,5 +883,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Seat Your Most Curious Guests Apart, Then Watch the Table Deepen",
+    "slug": "curious-minds-table-guest-dynamics",
+    "meta_description": "Curating guest dynamics for depth starts with who asks the second question. How I seat curious minds at the table, and where it fails.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/19986462/pexels-photo-19986462.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
