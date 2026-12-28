@@ -899,5 +899,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pick One Feeling, Then Cut Your Best Dish",
+    "slug": "menus-designed-around-one-feeling",
+    "meta_description": "Menus designed around a feeling ask you to cut good food. How to choose the emotion, pace the room and end the night so it stays.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/6715186/pexels-photo-6715186.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "flavourjournal.biomedcentral.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
