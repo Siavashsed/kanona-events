@@ -916,5 +916,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Guest's Arrival Needs Ninety Seconds With Nothing to Do",
+    "slug": "threshold-moment-first-ninety-seconds",
+    "meta_description": "Design the threshold moment of a guest's arrival: one scent, one light, one human voice, and ninety seconds before anyone asks for anything.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/18797771/pexels-photo-18797771.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
