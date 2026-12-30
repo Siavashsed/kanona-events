@@ -932,5 +932,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The First Five Minutes Decide What Your Guests Will Feel",
+    "slug": "first-five-minutes-guest-arrival",
+    "meta_description": "Design the first five minutes of guest arrival with scent, sound, light and one small task, so people put the street down and feel the room.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/8633327/pexels-photo-8633327.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "en.wikipedia.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
