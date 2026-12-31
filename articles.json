@@ -949,5 +949,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Tactile Design Starts at the Floor, Long Before the Candles",
+    "slug": "tactile-design-event-atmosphere",
+    "meta_description": "Tactile design shapes event atmosphere through floors, linen and objects in hand. Where to spend, what fails, and why one texture beats ten.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/9485834/pexels-photo-9485834.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "access-board.gov",
+      "science.org",
+      "nature.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Sphere Opened With $2.3 Billion of Sky. Watch the Floor.",
+    "slug": "sphere-las-vegas-2023-opening",
+    "meta_description": "Sphere Las Vegas opened in September 2023 with U2. What the $2.3 billion room means for experiential events, and what it can't buy.",
+    "date": "June 16, 2023",
+    "date_iso": "2023-06-16",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/16637458/pexels-photo-16637458.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sphereentertainmentco.com",
+      "holoplot.com",
+      "en.wikipedia.org",
+      "london.gov.uk",
+      "frontiersin.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
