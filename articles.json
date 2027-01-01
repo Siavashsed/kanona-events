@@ -989,5 +989,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Hosts Waste the Threshold. Ninety Seconds Can Save It",
+    "slug": "threshold-effect-event-entryways",
+    "meta_description": "The threshold effect begins at your door. How entryways, scent, sound and a short pause pull event guests out of their day.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/7350000/pexels-photo-7350000.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "bmcpsychology.biomedcentral.com",
+      "journals.uchicago.edu"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
