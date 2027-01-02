@@ -1007,5 +1007,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pacing an Evening? Spend Your Silence Before the Peak",
+    "slug": "pacing-an-evening-quiet-and-crescendo",
+    "meta_description": "Pacing an evening like a story: put the quiet just before your crescendo, set the peak late, and design an ending your guests will carry home.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Kani Sedighi",
+    "image": "https://images.pexels.com/photos/7748468/pexels-photo-7748468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "heart.bmj.com",
+      "journals.sagepub.com",
+      "sciencedirect.com"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
